@@ -25,5 +25,5 @@ CHALLENGE(S) FACED
 ![challenge](https://drive.google.com/file/d/1w91NiSLyICR47E8kr0g2ymN0auiR14Ij/view?usp=drive_link)
 
 TOTAL TIME SPENT
-It took me about 100 mins the first day.
+1. It took me about 100 mins the first day.
 
